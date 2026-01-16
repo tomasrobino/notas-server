@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/api")
 public class ServerController {
 
-    @GetMapping("/hello")
+    @GetMapping("/user")
     public String hello() {
         return "Hello, world";
     }

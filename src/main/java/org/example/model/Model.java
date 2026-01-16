@@ -1,4 +1,4 @@
-package org.example.models;
+package org.example.model;
 
 public abstract class Model {
     protected Long id;
