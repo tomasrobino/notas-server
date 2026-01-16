@@ -6,7 +6,7 @@ import java.util.Date;
 
 @Entity
 @Table(name = "notes")
-public class Note {
+public class Note extends Model {
     @Id
     private Long id;
     private String title;
@@ -26,14 +26,6 @@ public class Note {
         this.content = content;
         this.created = new Date();
         this.updated = new Date();
-    }
-
-    public Long getId() {
-        return id;
-    }
-
-    public void setId(Long id) {
-        this.id = id;
     }
 
     public String getTitle() {
