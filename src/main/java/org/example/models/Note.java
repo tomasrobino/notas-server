@@ -1,13 +1,11 @@
 package org.example.models;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import jakarta.persistence.JoinColumn;
-import jakarta.persistence.ManyToOne;
+import jakarta.persistence.*;
 
 import java.util.Date;
 
 @Entity
+@Table(name = "notes")
 public class Note {
     @Id
     private Long id;
